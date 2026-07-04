@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I Miss When We Used to Talk</title>
+<iframe width="0" height="0" src="http://youtuberepeater.com/watch?v=WFgt2s_CV1g#" frameborder="0" allowfullscreen></iframe>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        background:linear-gradient(-45deg,#ff6ec7,#6ec6ff,#ffe66d,#7dff8a,#c77dff);
+        background-size:400% 400%;
+        animation:gradient 12s ease infinite;
+        overflow:hidden;
+    }
+
+    @keyframes gradient{
+        0%{background-position:0% 50%;}
+        50%{background-position:100% 50%;}
+        100%{background-position:0% 50%;}
+    }
+
+    .card{
+        background:rgba(255,255,255,0.18);
+        backdrop-filter:blur(10px);
+        padding:50px;
+        border-radius:30px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.25);
+        max-width:700px;
+    }
+
+    h1{
+        font-size:3rem;
+        color:white;
+        text-shadow:2px 2px 8px rgba(0,0,0,0.3);
+    }
+
+    .emoji{
+        font-size:90px;
+        margin:20px 0;
+    }
+
+    h2{
+        margin-top:10px;
+        color:#fffde7;
+        font-size:2rem;
+        text-shadow:2px 2px 6px rgba(0,0,0,0.25);
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>I miss when we used to talk</h1>
+
+    <div class="emoji">🙂</div>
+
+    <h2>Turn that frown upside down!!</h2>
+</div>
+
+<!--
+Place a legally obtained copy of "My Type" by Jaiyash
+in the same folder as this HTML file and name it:
+my-type.mp3
+-->
+
+<audio autoplay loop>
+    <source src="my-type.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+
+</body>
+</html>
